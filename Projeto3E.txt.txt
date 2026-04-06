@@ -1,0 +1,3 @@
+06/04
+Aprendemos a criar a conta e configurar o gitHub/gitforwindows
+
